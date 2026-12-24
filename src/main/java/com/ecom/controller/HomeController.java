@@ -87,6 +87,11 @@ public class HomeController {
 		m.addAttribute("products", allActiveProducts);
 		return "index";
 	}
+	
+	@GetMapping("/hello")
+	public String hello() {
+		return "return hello for feature branch";
+	}
 
 	@GetMapping("/signin")
 	public String login() {
